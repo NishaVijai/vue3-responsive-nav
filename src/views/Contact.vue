@@ -240,16 +240,23 @@ export default {
       textarea {
         width: 100%;
         padding: 0.75rem;
-        background: rgba(255, 255, 255, 0.05);
-        border: 1px solid rgba(255, 255, 255, 0.1);
+        background: rgba(255, 255, 255, 0.1);
+        border: 1px solid rgba(255, 255, 255, 0.25);
         border-radius: 4px;
         color: #fff;
         font-family: inherit;
         font-size: 1rem;
+        box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
 
         &:focus {
           outline: none;
           border-color: #00afea;
+          background: rgba(255, 255, 255, 0.15);
+          box-shadow: 0 0 0 3px rgba(0, 175, 234, 0.2);
+        }
+
+        &::placeholder {
+          color: rgba(255, 255, 255, 0.5);
         }
       }
 
