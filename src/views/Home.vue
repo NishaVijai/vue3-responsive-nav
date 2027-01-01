@@ -145,7 +145,8 @@ export default {
     }
 
     p {
-      padding-bottom: 1rem;
+      margin-bottom: 2rem;
+      line-height: 1.8;
     }
 
     @media (min-width: 1140px) {
