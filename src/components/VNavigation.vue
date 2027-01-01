@@ -37,20 +37,22 @@
       <transition name="mobile-nav">
         <ul v-show="mobileNav" class="dropdown-nav">
           <li>
-            <router-link class="link" :to="{ name: 'Home' }">Home</router-link>
+            <router-link class="link" :to="{ name: 'Home' }" @click="closeMobileNav"
+              >Home</router-link
+            >
           </li>
           <li>
-            <router-link class="link" :to="{ name: 'About' }"
+            <router-link class="link" :to="{ name: 'About' }" @click="closeMobileNav"
               >About</router-link
             >
           </li>
           <li>
-            <router-link class="link" :to="{ name: 'Portfolio' }"
+            <router-link class="link" :to="{ name: 'Portfolio' }" @click="closeMobileNav"
               >Portfolio</router-link
             >
           </li>
           <li>
-            <router-link class="link" :to="{ name: 'Contact' }"
+            <router-link class="link" :to="{ name: 'Contact' }" @click="closeMobileNav"
               >Contact</router-link
             >
           </li>
@@ -81,6 +83,10 @@ export default {
   methods: {
     toggleMobileNav() {
       this.mobileNav = !this.mobileNav;
+    },
+
+    closeMobileNav() {
+      this.mobileNav = false;
     },
 
     updateScroll() {
