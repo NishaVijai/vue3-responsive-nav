@@ -4,7 +4,7 @@
 - https://vue3-responsive-navigation-component.netlify.app/
 
 ## Screenshot
-![vue3-responsive-nav](https://github.com/NishaVijai/vue3-responsive-nav/assets/26595961/b910da59-e799-49c6-ba1e-a567dc759b04)
+<img width="3840" height="3343" alt="Responsive navigation" src="https://github.com/user-attachments/assets/1a68f4aa-137a-4f61-b752-ade8b4d296ff" />
 
 ## Features
 
